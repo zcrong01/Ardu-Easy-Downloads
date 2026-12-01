@@ -4,7 +4,7 @@ Windows 10·11 x64용 아두이노 코드 편집·검사·업로드 앱입니다
 
 ## 다운로드
 
-공개 준비 파일: **Ardu-Easy_Setup.exe** / 10,858,139바이트.
+공개 설치 파일: **Ardu-Easy_Setup.exe** / 10,858,139바이트.
 
 이번 1.44는 단일 USB 보드의 자동 재연결, 최초 준비·자동 연결·수동 설정 구분, 작업 안내의 진행·완료 색상과 정상 결과의 팝업 감소를 포함합니다. 이전 1.43과 기존 버전은 보존합니다.
 
@@ -20,9 +20,9 @@ SHA256: `c44da01e113e90fce5d7e969cb428f5598fed94f19df7e984ec089dcc8214785`
 
 [AI교육연구회](https://aiers.kr/) · [홈페이지 다운로드 안내](https://aiers.kr/tools/ardu-easy/)
 
-## 1.44 게시 예정 계약
+## 1.44 공개 다운로드
 
-[1.44 설치 파일 (정상 공개 후 이용)](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.44/Ardu-Easy_Setup.exe) · [정확 체크섬](SHA256SUMS). 현재는 로컬 준비 상태이며 실제 공개 완료 시각·Release/asset ID와 다운로드 검증은 후속 게시 기록에서 확인합니다.
+[1.44 설치 파일](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.44/Ardu-Easy_Setup.exe) · [정확 체크섬](SHA256SUMS). 1.44 공개일은 2026-12-01(KST)입니다. 최종 익명 다운로드의 전체 크기·SHA256을 확인했습니다. 현재 홈페이지 배포는 1.43이며 1.44 홈페이지 갱신은 정확 PR 검토 대기 중입니다. 실제 게시 시각·Release/asset ID는 download-manifest.json에 기록했습니다.
 
 ## 이전 버전 다운로드
 
