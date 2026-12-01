@@ -22,7 +22,7 @@ SHA256: `c44da01e113e90fce5d7e969cb428f5598fed94f19df7e984ec089dcc8214785`
 
 ## 1.44 공개 다운로드
 
-[1.44 설치 파일](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.44/Ardu-Easy_Setup.exe) · [정확 체크섬](SHA256SUMS). 1.44 공개일은 2026-12-01(KST)입니다. 최종 익명 다운로드의 전체 크기·SHA256을 확인했습니다. 현재 홈페이지 배포는 1.43이며 1.44 홈페이지 갱신은 정확 PR 검토 대기 중입니다. 실제 게시 시각·Release/asset ID는 download-manifest.json에 기록했습니다.
+[1.44 설치 파일](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.44/Ardu-Easy_Setup.exe) · [정확 체크섬](SHA256SUMS). 1.44 공개일은 2026-12-01(KST)입니다. 최종 익명 다운로드의 전체 크기·SHA256을 확인했습니다. 현재 홈페이지는 1.44로 게시됐으며, 홈페이지의 실제 다운로드 버튼으로 받은 파일의 전체 크기·SHA256을 확인했습니다. 실제 게시 시각·Release/asset ID는 download-manifest.json에 기록했습니다.
 
 ## 이전 버전 다운로드
 

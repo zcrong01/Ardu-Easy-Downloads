@@ -153,11 +153,13 @@
   "release_target_commit": "90a2920406512f19dccb6f471352a39ba8e62015",
   "published_at_utc": "2026-12-01T13:08:39Z",
   "published_date_kst": "2026-12-01",
-  "homepage_distribution_version": "1.43",
-  "homepage_update_status": "pending_exact_PR_review",
+  "homepage_distribution_version": "1.44",
+  "homepage_update_status": "published_verified",
   "anonymous_download_verified": {
     "bytes": 10858139,
     "sha256": "c44da01e113e90fce5d7e969cb428f5598fed94f19df7e984ec089dcc8214785",
     "verified_at_utc": "2026-12-01T13:09:30.926Z"
-  }
+  },
+  "homepage_verified_at_utc": "2026-12-01T13:22:01.264Z",
+  "homepage_published_at_utc": "2026-12-01T13:17:23.872Z"
 }
