@@ -1,3 +1,36 @@
+# 아두쉽게(Ardu-Easy) 1.44
+
+Windows 10·11 x64용 아두이노 코드 편집·검사·업로드 앱입니다. Python 별도 설치 없이 현재 Windows 사용자에게 설치합니다.
+
+## 다운로드
+
+공개 준비 파일: **Ardu-Easy_Setup.exe** / 10,858,139바이트.
+
+이번 1.44는 단일 USB 보드의 자동 재연결, 최초 준비·자동 연결·수동 설정 구분, 작업 안내의 진행·완료 색상과 정상 결과의 팝업 감소를 포함합니다. 이전 1.43과 기존 버전은 보존합니다.
+
+SHA256: `c44da01e113e90fce5d7e969cb428f5598fed94f19df7e984ec089dcc8214785`
+
+## 확인 범위
+
+정식 앱의 합성 자체검사84개 및 재연결46개, 설치기 구조·자료 보존 계약을 검증했습니다. 사용자는 시험본에 ‘이상 없음’이라고 확인했습니다. 이 진술을 실제 USB 세부 탈착·모든 보드·다른 PC·설치/업데이트/제거 실험까지 완료한 것으로 확대하지 않습니다. USB 연결 표시와 실제 보드 통신·업로드·부품 동작은 다릅니다.
+
+미서명(NotSigned) 프로그램으로 Windows SmartScreen 또는 조직 정책에 따라 안내/차단될 수 있습니다. 서명/기관 정책을 우회하지 않습니다. 현재 베타는 2026-12-31까지 사용 가능하며 2027-01-01부터 업데이트 안내가 표시됩니다.
+
+© 2026 AI교육연구회. 독자 코드·디자인의 사전 서면 허락 없는 상업적 이용을 금지합니다. 사용자 코드 권리는 이전되지 않습니다. 포함된 외부 구성요소는 각각의 독립 라이선스를 따릅니다. 설치파일의 THIRD_PARTY_NOTICES.txt 및 licenses 폴더를 확인하세요.
+
+[AI교육연구회](https://aiers.kr/) · [홈페이지 다운로드 안내](https://aiers.kr/tools/ardu-easy/)
+
+## 1.44 게시 예정 계약
+
+[1.44 설치 파일 (정상 공개 후 이용)](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.44/Ardu-Easy_Setup.exe) · [정확 체크섬](SHA256SUMS). 현재는 로컬 준비 상태이며 실제 공개 완료 시각·Release/asset ID와 다운로드 검증은 후속 게시 기록에서 확인합니다.
+
+## 이전 버전 다운로드
+
+[1.43](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.43/Ardu-Easy_v1.43_Setup.exe) · [1.42](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.42/Ardu-Easy_v1.42_Setup.exe) · [1.41](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.41/Ardu-Easy_v1.41_Setup.exe) · [1.4](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.4/Ardu-Easy_v1.4_Setup.exe) · [2026.10.14.7](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v2026.10.14.7/Ardu-Easy_Setup.exe)
+
+<details>
+<summary>1.43 당시 README (과거 버전의 보존 기록)</summary>
+
 # 아두쉽게(Ardu-Easy) 1.43
 
 드라이버 실버전·날짜·공급자와 포트 발견/업로드 성공을 구분하고, com-state 실패 진단·공식 해결 안내·질문 복사를 보완했습니다. 부품 점검은 왼쪽7번째 버튼이며 성공 로드 시 예제 선택을 비웁니다. 코드 상단 −/100%/＋는 코드·행번호 글자만70~200%로 조절합니다.
@@ -17,3 +50,5 @@
 [1.43 설치 파일](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.43/Ardu-Easy_v1.43_Setup.exe)을 로그인 없이 내려받을 수 있습니다.
 
 기존 [1.42](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.42/Ardu-Easy_v1.42_Setup.exe) · [1.41](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.41/Ardu-Easy_v1.41_Setup.exe) · [1.4](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v1.4/Ardu-Easy_v1.4_Setup.exe) · [1.3](https://github.com/zcrong01/Ardu-Easy-Downloads/releases/download/ardu-easy-v2026.10.14.7/Ardu-Easy_Setup.exe) 공개 파일은 보존합니다.
+
+</details>
